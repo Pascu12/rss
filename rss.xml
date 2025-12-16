@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rss SYSTEM "rss.dtd">
+<rss version="2.0">
+    <channel>
+        <title>
+            Lenguaje de Marcas
+        </title>
+        <link>
+            https://www.google.es
+        </link>
+        <description>Sin mas</description>
+        <item>
+            <title>LMGSI la ultima semana de clase</title>
+            <link>https://www.google.es</link>
+            <description>esta chulo tio</description>
+            <pubDate>Tue, 16 Dec 2025 7:30:00</pubDate>
+        </item>
+    </channel>
+</rss>
